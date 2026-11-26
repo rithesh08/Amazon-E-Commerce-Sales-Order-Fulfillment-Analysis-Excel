@@ -27,9 +27,9 @@ amazon-ecommerce-sales-excel/
 4. **Interactive Stakeholder Dashboard:** Consolidated key KPIs, Pivot Charts, and interactive Slicers into a single executive view so stakeholders can dynamically slice performance by product category, city, and order status.
 
 ## Dashboard Preview
-![Executive Dashboard Overview](screenshots/dashboard_overview.png)
+![Executive Dashboard Overview](amazon-ecommerce-sales-excel/screenshots/dashboard_overview.png)
 
-![Pivot Tables Overview](screenshots/pivot_tables_overview.png)
+![Pivot Tables Overview](amazon-ecommerce-sales-excel/screenshots/pivot_tables_overview.png)
 
 ## How to Use
 1. Download `Amazon_Sales_Dashboard.xlsx` from this repository.
