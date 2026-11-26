@@ -29,6 +29,7 @@ amazon-ecommerce-sales-excel/
 ## Dashboard Preview
 ![Executive Dashboard Overview](amazon-ecommerce-sales-excel/screenshots/dashboard_overview.png)
 
+## Pivot Analysis
 ![Pivot Tables Overview](amazon-ecommerce-sales-excel/screenshots/pivot_tables_overview.png)
 
 ## How to Use
